@@ -1,0 +1,134 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EM Digital – Transformez vos idées en solutions numériques</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  <!-- Font Awesome Icons -->  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#f4f7fb;color:#1b2b4a;line-height:1.6}
+
+    header{
+      background:#ffffff;
+      color:#1b2b4a;
+      padding:30px 20px 25px;
+      text-align:center;
+      animation:fadeIn 1.2s ease-in-out;
+    }
+
+    header img{width:300px;margin-bottom:7px}
+    header h1{font-size:2.5rem;font-weight:700}
+    header p{font-size:1.2rem;margin-top:10px;font-weight: 500;opacity: 0,95;}
+
+    nav{
+      background:#f0f4f8;
+      box-shadow:0 2px 8px rgba(0,0,0,.1);
+      padding:12px;
+      text-align:center;
+    }
+    nav a{
+      margin:0 15px;
+      text-decoration:none;
+      color:#1b2b4a;
+      font-weight:600;
+    }
+
+    section{padding:70px 20px;max-width:1100px;margin:auto}
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:25px;
+    }
+
+    .card{
+      background:#fff;
+      padding:30px;
+      border-radius:15px;
+      text-align:center;
+      box-shadow:0 8px 25px rgba(0,0,0,.08);
+      transition:transform .4s, box-shadow .4s;
+      animation:slideUp .8s ease-in-out;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 15px 35px rgba(0,0,0,.15);
+    }
+
+    .card i{
+      font-size:2.5rem;
+      color:#8b1e3f;
+      margin-bottom:15px;
+    }
+
+    .contact{
+      background:#fff;
+      padding:40px;
+      border-radius:15px;
+      box-shadow:0 10px 30px rgba(0,0,0,.1);
+    }
+
+    .contact input, .contact textarea{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border-radius:8px;
+      border:1px solid #ccc;
+    }
+
+    .contact button{
+      background:#25D366;
+      color:#fff;
+      border:none;
+      padding:15px;
+      width:100%;
+      font-size:1rem;
+      font-weight:600;
+      border-radius:30px;
+      cursor:pointer;
+    }
+
+    footer{
+      background:#0a2a4a;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+    }
+
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes slideUp{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+  </style></head>
+<body><header>
+  <img src="logo-em-digital.png" alt="Logo EM Digital">
+  <p>Transformez vos idées en solutions numériques</p>
+</header><nav>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav><section id="services">
+  <h2 style="text-align:center;margin-bottom:40px">Nos Services</h2>
+  <div class="services">
+    <div class="card"><i class="fa-solid fa-code"></i><h3>Création de sites web</h3><p>Sites modernes, rapides et adaptés aux mobiles.</p></div>
+    <div class="card"><i class="fa-solid fa-palette"></i><h3>Design graphique</h3><p>Logos, affiches et identité visuelle professionnelle.</p></div>
+    <div class="card"><i class="fa-solid fa-bullhorn"></i><h3>Marketing digital</h3><p>Visibilité sur les réseaux sociaux.</p></div>
+    <div class="card"><i class="fa-solid fa-chalkboard-user"></i><h3>Formation numérique</h3><p>Initiation et perfectionnement digital.</p></div>
+  </div>
+</section><section id="contact">
+  <h2 style="text-align:center;margin-bottom:30px">Contactez-nous</h2>
+  <div class="contact">
+    <input type="text" id="nom" placeholder="Votre nom" required>
+    <input type="text" id="service" placeholder="Service souhaité" required>
+    <textarea id="message" placeholder="Votre message"></textarea>
+    <button onclick="sendWhatsApp()"><i class="fa-brands fa-whatsapp"></i> Contacter via WhatsApp</button>
+  </div>
+</section><footer>
+  <p>© 2026 EM Digital – Tous droits réservés</p>
+</footer><script>
+function sendWhatsApp(){
+  const nom=document.getElementById('nom').value;
+  const service=document.getElementById('service').value;
+  const message=document.getElementById('message').value;
+  const phone='243851575776';
+  const url=`https://wa.me/${phone}?text=Bonjour, je suis ${nom}. Je souhaite ${service}. ${message}`;
+  window.open(url,'_blank');
+}
+</script></body>
+</html>
